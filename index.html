@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recrutamento de Agentes Secretos</title>
+  <link rel="shortcut icon" href="https://i.postimg.cc/3NNn5jhv/nave-favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🛸 Cadastro de Agentes Secretos</h1>
+  <form>
+    <fieldset>
+      <legend>Informações do Agente</legend>
+
+      <label>
+        Nome do Agente:
+        <input type="text" name="nome" maxlength="15" required autofocus>
+      </label>
+
+      <label>
+        Codinome (somente letras maiúsculas):
+        <input type="text" name="codinome" pattern="[A-Z]{2,15}" title="Use apenas letras maiúsculas" required>
+      </label>
+
+      <label>
+        Idade:
+        <input type="number" name="idade" min="18" max="60" required>
+      </label>
+
+      <label>
+        Planeta de Origem:
+        <input type="text" name="planeta" value="Terra" readonly>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Dados da Missão</legend>
+
+      <label>
+        E-mail Secreto:
+        <input type="email" name="email" required autocomplete="off">
+      </label>
+
+      <label>
+        Código de Acesso:
+        <input type="text" value="TOPSECRET" disabled>
+      </label>
+    </fieldset>
+
+    <button type="submit">Enviar Recrutamento</button>
+  </form>
+</body>
+</html>
